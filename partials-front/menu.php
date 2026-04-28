@@ -17,10 +17,16 @@
     <section class="navbar">
         <div class="container">
             <div class="logo">
+<<<<<<< HEAD
                 <a href="https://github.com/SayasAhamed" target="_blank" title="Logo"> 
                     <img src="images/logo.png" alt="Restaurant Logo" class="img-responsive" style="height:75px; width: 82px;"><div>Cafe Aura</div> 
                 </a> 
                 
+=======
+                <a href="<?php echo SITEURL; ?>" title="Logo">
+                    <img src="images/logo.png" alt="Restaurant Logo" class="img-responsive">
+                </a>
+>>>>>>> a58f3ac5cfde23a36021f898d88149209a9a39be
             </div>
 
             <div class="menu text-right">

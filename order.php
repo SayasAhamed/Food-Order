@@ -96,6 +96,7 @@
                 <fieldset>
                     <legend>Order Details</legend>
                     <div class="order-label">Full Name</div>
+<<<<<<< HEAD
                     <input type="text" name="full-name" placeholder="E.g. SayasAhamed" class="input-responsive" required>
 
                     <div class="order-label">Phone Number</div>
@@ -103,6 +104,15 @@
 
                     <div class="order-label">Email</div>
                     <input type="email" name="email" placeholder="E.g. sayasahamed1@gmail.com" class="input-responsive" required>
+=======
+                    <input type="text" name="full-name" placeholder="E.g. Amigos" class="input-responsive" required>
+
+                    <div class="order-label">Phone Number</div>
+                    <input type="tel" name="contact" placeholder="E.g. +94xxxxxxxxx" class="input-responsive" required>
+
+                    <div class="order-label">Email</div>
+                    <input type="email" name="email" placeholder="E.g. Ami***s@gmail.com" class="input-responsive" required>
+>>>>>>> a58f3ac5cfde23a36021f898d88149209a9a39be
 
                     <div class="order-label">PickUp or Dine-in?</div>
                     <textarea name="address" rows="3" placeholder="Order for PickUp or Dine?" class="input-responsive" required></textarea>
