@@ -44,7 +44,7 @@
 
             <!--Login form Ends here-->
 
-            <p class="text-center">Created By - <a href="www.Group@Amigo's.com">Group Amigo's</a></p>
+            <p class="text-center">Created By - <a href="https://github.com/SayasAhamed" target="_blank">Sayas Mansoor©</a></p>
         </div>
 
     </body>

@@ -29,6 +29,7 @@ The **Restaurant Food Ordering System** includes:
   * 🍔 Foods
   * 📦 Orders
 
+<img src="Screenshots\adminlogin.png">
 ---
 
 ## 🛠️ Tech Stack
