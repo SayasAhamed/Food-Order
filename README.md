@@ -25,11 +25,28 @@ The **Restaurant Food Ordering System** includes:
 * Manage:
 
   * 👤 Admin users
-  * 🧩 Categories
-  * 🍔 Foods
-  * 📦 Orders
+  <div>
+    <img src="Screenshots\adminlogin.png">
+    <img src="Screenshots\admindashboard.png">
+  </div>
 
-<img src="Screenshots\adminlogin.png">
+  * 🧩 Categories
+  <div>
+    <img src="Screenshots\manageorders.png">
+    <img src="Screenshots\managecategory.png">
+    <img src="Screenshots\managefood.png">
+  </div>
+
+  * 🍔 Foods
+  <div>
+    <img src="Screenshots\addfood.png">
+    <img src="Screenshots\addcategory.png">
+  <div>
+
+  * 📦 Orders
+  <div>  
+    <img src="Screenshots\updateorders.png">
+  </div>
 ---
 
 ## 🛠️ Tech Stack
@@ -51,6 +68,11 @@ The **Restaurant Food Ordering System** includes:
 * Order placement system
 * Responsive UI
 
+<div>
+  <img src="Screenshots\Menu.png">
+  <img src="Screenshots\foodmenu.png">
+  <img src="Screenshots\search.png">
+</div>
 ---
 
 ### 🔐 Admin Features
@@ -68,6 +90,12 @@ The **Restaurant Food Ordering System** includes:
 * Add / Update / Delete Food
 * Update Order Status
 
+  <div>
+    <img src="Screenshots\manageadmin.png">
+    <img src="Screenshots\adminupdate.png">
+    <img src="Screenshots\pchange.png">
+  </div>
+
 ---
 
 ### 📦 Order Management
@@ -80,6 +108,9 @@ The **Restaurant Food Ordering System** includes:
   * Served
   * Cancelled 
 
+  <div>
+    <img src="Screenshots\updateorders2.png">
+  </div>
 ---
 
 ### 🖼️ Image Upload System
